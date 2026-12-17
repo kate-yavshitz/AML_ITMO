@@ -1,0 +1,14 @@
+
+D:\AML_labs\lab2-aphasia-mtl\
+
+cd /mnt/d/AML_labs/lab2-aphasia-mtl
+docker build -t lab-aphasia-mtl .          # образ с другим именем для лабы 2
+
+
+docker run --rm --gpus all \
+  -v /mnt/d/AML_labs/sound/raw:/app/data/raw \
+  -v $(pwd)/data:/app/data \
+  -v $(pwd)/configs:/app/configs \
+  -v $(pwd)/checkpoints:/app/checkpoints \
+  -v $(pwd)/reports:/app/reports \
+  lab-aphasia-mtl

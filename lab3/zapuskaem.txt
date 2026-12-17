@@ -1,0 +1,11 @@
+docker build -t lab3-rl .
+docker run --rm \
+  -v /mnt/d/AML_labs/lab2-aphasia-mtl/data:/app/data \
+  -v $(pwd)/reports:/app/reports \
+  -v $(pwd)/checkpoints:/app/checkpoints \
+  lab3-rl bash scripts/run_all.sh configs/aphasia.yaml
+
+
+  # после каждого прогона
+cp reports/metrics.json reports/metrics_cost002_seed7.json   # пример
+cp reports/metrics.json reports/metrics_cost002_seed42.json

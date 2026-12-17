@@ -1,0 +1,12 @@
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+pyyaml>=6.0
+plotly>=5.18
+soundfile>=0.12
+mypy>=1.8
+types-PyYAML>=6.0
+# опционально: только для экстракции эмбеддингов из raw-аудио (режим aphasia)
+transformers>=4.36

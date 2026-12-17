@@ -1,0 +1,8 @@
+data/
+reports/
+checkpoints/
+*.zip
+__pycache__/
+*.pyc
+.git/
+.mypy_cache/

@@ -1,0 +1,124 @@
+(base) katya@DESKTOP-3NB6C4S:/mnt/d/AML_labs/lab3-aphasia-rl$ docker run --rm \
+  -v /mnt/d/AML_labs/lab2-aphasia-mtl/data:/app/data \
+  -v $(pwd)/reports:/app/reports \
+  -v $(pwd)/checkpoints:/app/checkpoints \
+  lab3-rl bash scripts/run_all.sh configs/aphasia.yaml
+=== Лаба 3 (RL) — конфиг: configs/aphasia.yaml ===
+--- 1/3: обучение (данные скачиваются/читаются автоматически) ---
+[train] устройство: cpu
+[train] датасет: 281 эпизодов, классы ['control', 'aphasia'], train/val/test = 206/37/38
+[train] обновление    25 | loss +0.332 | train R +0.181 acc 0.750 | val R +0.288 acc 0.649 len 1.2
+[train] обновление    50 | loss +0.703 | train R +0.328 acc 0.844 | val R +0.499 acc 0.757 len 1.3
+[train] обновление    75 | loss -0.750 | train R +0.495 acc 0.844 | val R +0.505 acc 0.757 len 1.2
+[train] обновление   100 | loss -0.443 | train R +0.561 acc 0.906 | val R +0.593 acc 0.811 len 1.6
+[train] обновление   125 | loss +0.379 | train R +0.622 acc 0.969 | val R +0.647 acc 0.838 len 1.6
+[train] обновление   150 | loss -3.923 | train R +0.375 acc 0.875 | val R +0.750 acc 0.892 len 1.7
+[train] обновление   175 | loss -5.307 | train R +0.630 acc 0.938 | val R +0.666 acc 0.838 len 1.2
+[train] обновление   200 | loss -2.973 | train R +0.314 acc 0.844 | val R +0.769 acc 0.892 len 1.3
+[train] обновление   225 | loss +1.337 | train R +0.598 acc 0.969 | val R +0.646 acc 0.838 len 1.6
+[train] обновление   250 | loss -1.102 | train R +0.677 acc 0.969 | val R +0.862 acc 0.946 len 1.6
+[train] обновление   275 | loss -5.393 | train R +0.636 acc 0.938 | val R +0.627 acc 0.838 len 2.0
+[train] обновление   300 | loss -6.612 | train R +0.367 acc 0.844 | val R +0.865 acc 0.946 len 1.5
+[train] обновление   325 | loss -8.401 | train R +0.630 acc 0.938 | val R +0.920 acc 0.973 len 1.5
+[train] обновление   350 | loss -10.183 | train R +0.572 acc 0.906 | val R +0.769 acc 0.892 len 1.3
+[train] обновление   375 | loss -3.843 | train R +0.700 acc 0.969 | val R +0.820 acc 0.919 len 1.4
+[train] обновление   400 | loss -0.101 | train R +0.492 acc 0.938 | val R +0.861 acc 0.946 len 1.6
+[train] обновление   425 | loss -3.733 | train R +0.581 acc 0.969 | val R +0.865 acc 0.946 len 1.5
+[train] обновление   450 | loss -3.999 | train R +0.550 acc 0.938 | val R +0.804 acc 0.946 len 2.8
+[train] обновление   475 | loss +0.337 | train R +0.627 acc 0.969 | val R +0.842 acc 0.946 len 2.0
+[train] обновление   500 | loss -19.628 | train R +0.572 acc 0.938 | val R +0.831 acc 0.946 len 2.2
+[train] обновление   525 | loss +0.532 | train R +0.750 acc 1.000 | val R +0.841 acc 0.946 len 2.0
+[train] обновление   550 | loss -2.528 | train R +0.598 acc 0.969 | val R +0.799 acc 0.919 len 1.8
+[train] обновление   575 | loss -44.744 | train R +0.667 acc 0.969 | val R +0.736 acc 0.892 len 1.9
+[train] обновление   600 | loss +2.124 | train R +0.728 acc 1.000 | val R +0.772 acc 0.919 len 2.3
+[train] обновление   625 | loss -62.856 | train R +0.798 acc 0.938 | val R +0.749 acc 0.919 len 2.8
+[train] обновление   650 | loss +1.233 | train R +0.800 acc 1.000 | val R +0.865 acc 0.973 len 2.6
+[train] обновление   675 | loss -7.716 | train R +0.828 acc 0.969 | val R +0.765 acc 0.946 len 3.5
+[train] обновление   700 | loss -13.052 | train R +0.498 acc 0.875 | val R +0.857 acc 0.973 len 2.8
+[train] обновление   725 | loss +0.566 | train R +0.705 acc 0.969 | val R +0.766 acc 0.946 len 3.5
+[train] обновление   750 | loss -51.765 | train R +0.562 acc 0.938 | val R +0.769 acc 0.946 len 3.5
+[train] обновление   775 | loss +1.251 | train R +0.725 acc 1.000 | val R +0.773 acc 0.946 len 3.4
+[train] обновление   800 | loss -6.877 | train R +0.708 acc 0.969 | val R +0.776 acc 0.946 len 3.3
+[train] обновление   825 | loss -8.890 | train R +0.637 acc 0.969 | val R +0.764 acc 0.946 len 3.6
+[train] обновление   850 | loss +0.808 | train R +0.767 acc 1.000 | val R +0.755 acc 0.946 len 3.7
+[train] обновление   875 | loss -14.304 | train R +0.664 acc 0.969 | val R +0.735 acc 0.946 len 4.1
+[train] обновление   900 | loss -22.563 | train R +0.714 acc 0.938 | val R +0.720 acc 0.946 len 4.4
+[train] обновление   925 | loss +0.515 | train R +0.805 acc 1.000 | val R +0.727 acc 0.946 len 4.3
+[train] обновление   950 | loss -37.268 | train R +0.641 acc 0.938 | val R +0.678 acc 0.919 len 4.2
+[train] обновление   975 | loss -134.792 | train R +0.655 acc 0.906 | val R +0.676 acc 0.919 len 4.2
+[train] обновление  1000 | loss +8.473 | train R +0.612 acc 1.000 | val R +0.651 acc 0.892 len 3.6
+[train] обновление  1025 | loss -39.383 | train R +0.547 acc 0.875 | val R +0.641 acc 0.892 len 3.9
+[train] обновление  1050 | loss +2.538 | train R +0.783 acc 1.000 | val R +0.685 acc 0.919 len 4.1
+[train] обновление  1075 | loss +1.350 | train R +0.748 acc 1.000 | val R +0.631 acc 0.892 len 4.1
+[train] early stopping на обновлении 1075
+[train] готово. Лучший val reward +0.920, чекпоинт: checkpoints/best.pt
+--- 2/3: оценка и бейзлайны ---
+[eval] чекпоинт checkpoints/best.pt (обновление 325)
+[eval] агент: {'accuracy': 0.8947368421052632, 'f1_macro': 0.7205882352941176, 'mean_reward': 0.7394736842105262, 'mean_fragments': 1.0, 'confusion_matrix': [[2, 3], [1, 32]]}
+[eval] бейзлайны: {
+  "random": {
+    "accuracy": 0.47368421052631576,
+    "f1_macro": 0.3602693602693603,
+    "mean_reward": -0.13289473684210532,
+    "mean_fragments": 1.605263157894737
+  },
+  "majority@1": {
+    "accuracy": 0.13157894736842105,
+    "f1_macro": 0.11627906976744186,
+    "mean_reward": -0.7868421052631578,
+    "mean_fragments": 1.0
+  },
+  "fixed-1": {
+    "accuracy": 0.9473684210526315,
+    "f1_macro": 0.8602941176470589,
+    "mean_reward": 0.8447368421052633,
+    "mean_fragments": 1.0
+  },
+  "fixed-2": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "mean_reward": 0.8999999999999999,
+    "mean_fragments": 2.0
+  },
+  "fixed-3": {
+    "accuracy": 0.9736842105263158,
+    "f1_macro": 0.9468531468531469,
+    "mean_reward": 0.7973684210526318,
+    "mean_fragments": 3.0
+  },
+  "fixed-5": {
+    "accuracy": 0.9736842105263158,
+    "f1_macro": 0.9468531468531469,
+    "mean_reward": 0.7000000000000001,
+    "mean_fragments": 4.947368421052632
+  },
+  "fixed-8": {
+    "accuracy": 0.9736842105263158,
+    "f1_macro": 0.9468531468531469,
+    "mean_reward": 0.5539473684210529,
+    "mean_fragments": 7.868421052631579
+  },
+  "fixed-13": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "mean_reward": 0.37368421052631573,
+    "mean_fragments": 12.526315789473685
+  },
+  "fixed-21": {
+    "accuracy": 0.9210526315789473,
+    "f1_macro": 0.8608058608058609,
+    "mean_reward": -0.0592105263157895,
+    "mean_fragments": 18.026315789473685
+  },
+  "fixed-29": {
+    "accuracy": 0.9473684210526315,
+    "f1_macro": 0.9010416666666667,
+    "mean_reward": -0.1131578947368422,
+    "mean_fragments": 20.157894736842106
+  }
+}
+[eval] артефакты записаны в reports
+--- 3/3: HTML-отчёт ---
+[report] отчёт записан: reports/report.html
+=== Готово. Отчёт: reports/report.html ===
+(base) katya@DESKTOP-3NB6C4S:/mnt/d/AML_labs/lab3-aphasia-rl$ 

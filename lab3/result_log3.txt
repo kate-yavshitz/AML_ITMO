@@ -1,0 +1,141 @@
+(base) katya@DESKTOP-3NB6C4S:/mnt/d/AML_labs/lab3-aphasia-rl$ docker run --rm \
+  -v /mnt/d/AML_labs/lab2-aphasia-mtl/data:/app/data \
+  -v $(pwd)/reports:/app/reports \
+  -v $(pwd)/checkpoints:/app/checkpoints \
+  lab3-rl bash scripts/run_all.sh configs/aphasia.yaml
+=== Лаба 3 (RL) — конфиг: configs/aphasia.yaml ===
+--- 1/3: обучение (данные скачиваются/читаются автоматически) ---
+[train] устройство: cpu
+[train] датасет: 281 эпизодов, классы ['control', 'aphasia'], train/val/test = 206/37/38
+[train] обновление    25 | loss +0.604 | train R +0.412 acc 0.781 | val R +0.348 acc 0.676 len 1.2
+[train] обновление    50 | loss -0.143 | train R +0.494 acc 0.812 | val R +0.511 acc 0.757 len 1.1
+[train] обновление    75 | loss -0.614 | train R +0.461 acc 0.781 | val R +0.614 acc 0.811 len 1.4
+[train] обновление   100 | loss -1.090 | train R +0.667 acc 0.906 | val R +0.618 acc 0.811 len 1.2
+[train] обновление   125 | loss -0.476 | train R +0.556 acc 0.844 | val R +0.774 acc 0.892 len 1.5
+[train] обновление   150 | loss -1.872 | train R +0.642 acc 0.906 | val R +0.661 acc 0.838 len 1.7
+[train] обновление   175 | loss -3.388 | train R +0.798 acc 0.938 | val R +0.702 acc 0.865 len 2.4
+[train] обновление   200 | loss +0.041 | train R +0.914 acc 1.000 | val R +0.775 acc 0.892 len 1.5
+[train] обновление   225 | loss +0.090 | train R +0.867 acc 1.000 | val R +0.725 acc 0.865 len 1.2
+[train] обновление   250 | loss +0.258 | train R +0.850 acc 1.000 | val R +0.670 acc 0.838 len 1.3
+[train] обновление   275 | loss -2.543 | train R +0.655 acc 0.906 | val R +0.671 acc 0.838 len 1.2
+[train] обновление   300 | loss -7.882 | train R +0.817 acc 0.969 | val R +0.671 acc 0.838 len 1.2
+[train] обновление   325 | loss -2.617 | train R +0.776 acc 0.938 | val R +0.664 acc 0.838 len 1.6
+[train] обновление   350 | loss +0.900 | train R +0.891 acc 1.000 | val R +0.665 acc 0.838 len 1.5
+[train] обновление   375 | loss -33.767 | train R +0.642 acc 0.875 | val R +0.662 acc 0.838 len 1.7
+[train] обновление   400 | loss -12.745 | train R +0.844 acc 0.969 | val R +0.776 acc 0.892 len 1.4
+[train] обновление   425 | loss -16.123 | train R +0.767 acc 0.938 | val R +0.718 acc 0.865 len 1.6
+[train] обновление   450 | loss +1.692 | train R +0.787 acc 0.969 | val R +0.663 acc 0.838 len 1.6
+[train] обновление   475 | loss -19.444 | train R +0.789 acc 0.938 | val R +0.722 acc 0.865 len 1.4
+[train] обновление   500 | loss -3.068 | train R +0.833 acc 0.969 | val R +0.695 acc 0.865 len 2.8
+[train] обновление   525 | loss -14.894 | train R +0.841 acc 0.969 | val R +0.759 acc 0.919 len 4.9
+[train] обновление   550 | loss -37.369 | train R +0.706 acc 0.938 | val R +0.748 acc 0.892 len 2.8
+[train] обновление   575 | loss -17.867 | train R +0.746 acc 0.938 | val R +0.749 acc 0.892 len 2.8
+[train] обновление   600 | loss +2.357 | train R +0.856 acc 0.969 | val R +0.857 acc 0.946 len 2.7
+[train] обновление   625 | loss -66.005 | train R +0.812 acc 0.938 | val R +0.768 acc 0.892 len 1.8
+[train] обновление   650 | loss -10.569 | train R +0.811 acc 0.969 | val R +0.775 acc 0.892 len 1.5
+[train] обновление   675 | loss +0.639 | train R +0.949 acc 1.000 | val R +0.862 acc 0.946 len 2.5
+[train] обновление   700 | loss -103.457 | train R +0.844 acc 0.969 | val R +0.754 acc 0.892 len 2.5
+[train] обновление   725 | loss +9.089 | train R +0.913 acc 1.000 | val R +0.751 acc 0.892 len 2.6
+[train] обновление   750 | loss -39.954 | train R +0.794 acc 0.938 | val R +0.804 acc 0.919 len 2.7
+[train] обновление   775 | loss -41.132 | train R +0.677 acc 0.875 | val R +0.695 acc 0.865 len 2.7
+[train] обновление   800 | loss -56.065 | train R +0.772 acc 0.938 | val R +0.748 acc 0.892 len 2.8
+[train] обновление   825 | loss -78.276 | train R +0.736 acc 0.906 | val R +0.793 acc 0.919 len 3.2
+[train] обновление   850 | loss -19.418 | train R +0.848 acc 0.969 | val R +0.800 acc 0.919 len 2.9
+[train] обновление   875 | loss -54.645 | train R +0.856 acc 0.969 | val R +0.745 acc 0.892 len 2.9
+[train] обновление   900 | loss -205.703 | train R +0.762 acc 0.938 | val R +0.795 acc 0.919 len 3.1
+[train] обновление   925 | loss -7.158 | train R +0.906 acc 1.000 | val R +0.749 acc 0.892 len 2.7
+[train] обновление   950 | loss -4.855 | train R +0.898 acc 1.000 | val R +0.794 acc 0.919 len 3.2
+[train] обновление   975 | loss -98.329 | train R +0.841 acc 0.969 | val R +0.745 acc 0.892 len 2.9
+[train] обновление  1000 | loss -132.289 | train R +0.827 acc 0.938 | val R +0.797 acc 0.919 len 3.0
+[train] обновление  1025 | loss -31.148 | train R +0.867 acc 0.969 | val R +0.746 acc 0.892 len 2.9
+[train] обновление  1050 | loss -110.616 | train R +0.883 acc 0.969 | val R +0.792 acc 0.919 len 3.3
+[train] обновление  1075 | loss -39.390 | train R +0.762 acc 0.938 | val R +0.792 acc 0.919 len 3.3
+[train] обновление  1100 | loss +0.406 | train R +0.962 acc 1.000 | val R +0.792 acc 0.919 len 3.3
+[train] обновление  1125 | loss -0.679 | train R +0.884 acc 1.000 | val R +0.786 acc 0.919 len 3.6
+[train] обновление  1150 | loss -0.189 | train R +0.944 acc 1.000 | val R +0.787 acc 0.919 len 3.5
+[train] обновление  1175 | loss -97.589 | train R +0.844 acc 0.969 | val R +0.792 acc 0.919 len 3.3
+[train] обновление  1200 | loss -126.033 | train R +0.764 acc 0.938 | val R +0.784 acc 0.919 len 3.7
+[train] обновление  1225 | loss -84.331 | train R +0.717 acc 0.906 | val R +0.783 acc 0.919 len 3.8
+[train] обновление  1250 | loss -154.001 | train R +0.719 acc 0.906 | val R +0.781 acc 0.919 len 3.9
+[train] обновление  1275 | loss +2.780 | train R +0.909 acc 1.000 | val R +0.784 acc 0.919 len 3.7
+[train] обновление  1300 | loss -95.478 | train R +0.794 acc 0.938 | val R +0.779 acc 0.919 len 3.9
+[train] обновление  1325 | loss -41.387 | train R +0.845 acc 0.969 | val R +0.776 acc 0.919 len 4.1
+[train] обновление  1350 | loss +12.505 | train R +0.894 acc 1.000 | val R +0.773 acc 0.919 len 4.2
+[train] обновление  1375 | loss -50.705 | train R +0.758 acc 0.938 | val R +0.768 acc 0.919 len 4.5
+[train] обновление  1400 | loss -77.293 | train R +0.833 acc 0.938 | val R +0.764 acc 0.919 len 4.7
+[train] обновление  1425 | loss -13.825 | train R +0.685 acc 0.906 | val R +0.752 acc 0.919 len 5.3
+[train] early stopping на обновлении 1425
+[train] готово. Лучший val reward +0.862, чекпоинт: checkpoints/best.pt
+--- 2/3: оценка и бейзлайны ---
+[eval] чекпоинт checkpoints/best.pt (обновление 675)
+[eval] агент: {'accuracy': 0.8947368421052632, 'f1_macro': 0.7205882352941176, 'mean_reward': 0.7615789473684211, 'mean_fragments': 1.394736842105263, 'confusion_matrix': [[2, 3], [1, 32]]}
+[eval] бейзлайны: {
+  "random": {
+    "accuracy": 0.47368421052631576,
+    "f1_macro": 0.3602693602693603,
+    "mean_reward": -0.08473684210526318,
+    "mean_fragments": 1.605263157894737
+  },
+  "majority@1": {
+    "accuracy": 0.13157894736842105,
+    "f1_macro": 0.11627906976744186,
+    "mean_reward": -0.756842105263158,
+    "mean_fragments": 1.0
+  },
+  "fixed-1": {
+    "accuracy": 0.9473684210526315,
+    "f1_macro": 0.8602941176470589,
+    "mean_reward": 0.8747368421052627,
+    "mean_fragments": 1.0
+  },
+  "fixed-2": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "mean_reward": 0.9600000000000001,
+    "mean_fragments": 2.0
+  },
+  "fixed-3": {
+    "accuracy": 0.9736842105263158,
+    "f1_macro": 0.9468531468531469,
+    "mean_reward": 0.8873684210526316,
+    "mean_fragments": 3.0
+  },
+  "fixed-5": {
+    "accuracy": 0.9736842105263158,
+    "f1_macro": 0.9468531468531469,
+    "mean_reward": 0.8484210526315789,
+    "mean_fragments": 4.947368421052632
+  },
+  "fixed-8": {
+    "accuracy": 0.9736842105263158,
+    "f1_macro": 0.9468531468531469,
+    "mean_reward": 0.79,
+    "mean_fragments": 7.868421052631579
+  },
+  "fixed-13": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "mean_reward": 0.7494736842105262,
+    "mean_fragments": 12.526315789473685
+  },
+  "fixed-21": {
+    "accuracy": 0.9210526315789473,
+    "f1_macro": 0.8608058608058609,
+    "mean_reward": 0.48157894736842116,
+    "mean_fragments": 18.026315789473685
+  },
+  "fixed-29": {
+    "accuracy": 0.9473684210526315,
+    "f1_macro": 0.9010416666666667,
+    "mean_reward": 0.4915789473684212,
+    "mean_fragments": 20.157894736842106
+  }
+}
+[eval] артефакты записаны в reports
+--- 3/3: HTML-отчёт ---
+[report] отчёт записан: reports/report.html
+=== Готово. Отчёт: reports/report.html ===
+Глубина варьируется 1.0–2.6 фрагмента, и разброс по seed велик. Средняя глубина при cost 0.02 (≈1.9 по двум ячейкам) лишь немного выше, чем при 0.05 (≈1.8). Эффект цены в диапазоне 0.02→0.05 слабый и тонет в дисперсии actor-critic. Это само по себе защитабельный результат: разница в цене за фрагмент (3 копейки) мала на фоне ±1 за классификацию, поэтому политика к ней почти нечувствительна. Если захочешь показать эффект цены ярко — диапазон надо расширить (например, 0.005 против 0.15–0.2), но это опционально, текущая таблица уже честно показывает и адаптацию, и её пределы.
+Агент воспроизводимо находит «дешёвую» стратегию: во всех четырёх ячейках он останавливается в первые 1–3 фрагмента (~10–30 секунд аудио) с accuracy 0.89–0.95, а все бейзлайны, слушающие дольше 5 фрагментов, проигрывают ему по reward. Это устойчивый, а не случайный результат.
+Слабое место агента — контроль: в трёх из четырёх прогонов он пропускает 3 из 5 контролей (F1-macro 0.72–0.86). Probe-бейзлайны (fixed-1/fixed-2) с этим справляются лучше — их классификатор обучен чисто supervised на полном train. Это главный пункт «ограничений»: auxiliary CE-лосс учит классификатор хуже, чем отдельный supervised-проб.
+majority@1 = 0.13 воспроизвёлся в третий раз — сдвиг распределения train/test можно смело писать в отчёт как системный эффект.

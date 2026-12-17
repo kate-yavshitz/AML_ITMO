@@ -1,0 +1,7 @@
+# torch и torchaudio устанавливаются отдельно (см. Dockerfile / README):
+# версия зависит от драйвера GPU.
+numpy>=1.23,<2          # numpy 2.x ломает torch 1.13
+scipy>=1.10             # запасной бэкенд чтения wav (если нет torchaudio)
+soundfile>=0.12         # основной запасной бэкенд: libsndfile читает «нестандартные» wav
+matplotlib>=3.7
+tqdm>=4.66

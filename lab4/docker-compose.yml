@@ -1,0 +1,9 @@
+services:
+  denoiser:
+    build: .
+    volumes:
+      - ./data:/app/data   # кэш датасета между запусками
+      - ./out:/app/out     # чекпоинт, метрики, отчёт
+    environment:
+      SMOKE: ${SMOKE:-0}
+      CHECKPOINT_URL: ${CHECKPOINT_URL:-}
